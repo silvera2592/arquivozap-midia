@@ -2045,5 +2045,19 @@
       "06-lista.jpg",
       "07-final.jpg"
     ]
+  },
+  "mandar-o-rg-para-uma-ia": {
+    "slug": "mandar-o-rg-para-uma-ia",
+    "titulo": "Mandar o RG? E se vazar?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-destaque.jpg",
+      "04-destaque.jpg",
+      "05-destaque.jpg",
+      "06-destaque.jpg",
+      "07-final.jpg"
+    ]
   }
 }
