@@ -2084,5 +2084,15 @@
       "07-destaque.jpg",
       "08-final.jpg"
     ]
+  },
+  "esperando-o-boleto-do-ipva-stories": {
+    "slug": "esperando-o-boleto-do-ipva-stories",
+    "titulo": "Esperando o boleto do IPVA? — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
