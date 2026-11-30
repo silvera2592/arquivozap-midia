@@ -2069,5 +2069,20 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "esperando-o-boleto-do-ipva": {
+    "slug": "esperando-o-boleto-do-ipva",
+    "titulo": "Esperando o boleto do IPVA?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-lista.jpg",
+      "04-lista.jpg",
+      "05-passos.jpg",
+      "06-destaque.jpg",
+      "07-destaque.jpg",
+      "08-final.jpg"
+    ]
   }
 }
