@@ -2094,5 +2094,19 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "who-signs-for-dad": {
+    "slug": "who-signs-for-dad",
+    "titulo": "Who signs for Dad if he can't?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-passos.jpg",
+      "03-destaque.jpg",
+      "04-passos.jpg",
+      "05-lista.jpg",
+      "06-lista.jpg",
+      "07-final.jpg"
+    ]
   }
 }
