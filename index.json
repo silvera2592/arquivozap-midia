@@ -2121,5 +2121,15 @@
       "05-destaque.jpg",
       "06-final.jpg"
     ]
+  },
+  "quanto-entrou-em-outubro-stories": {
+    "slug": "quanto-entrou-em-outubro-stories",
+    "titulo": "Quanto entrou em outubro? — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
