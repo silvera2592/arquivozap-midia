@@ -2131,5 +2131,13 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "filho-fez-18-autoescola-e-opcao": {
+    "slug": "filho-fez-18-autoescola-e-opcao",
+    "titulo": "Filho fez 18? Sem autoescola",
+    "formato": "vertical",
+    "arquivos": [
+      "01-reels.mp4"
+    ]
   }
 }
