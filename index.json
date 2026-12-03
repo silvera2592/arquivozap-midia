@@ -2139,5 +2139,19 @@
     "arquivos": [
       "01-reels.mp4"
     ]
+  },
+  "netos-na-pousada-leve-a-autorizacao": {
+    "slug": "netos-na-pousada-leve-a-autorizacao",
+    "titulo": "Netos na pousada? Leve a autorização",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-passos.jpg",
+      "04-destaque.jpg",
+      "05-lista.jpg",
+      "06-passos.jpg",
+      "07-final.jpg"
+    ]
   }
 }
