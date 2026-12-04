@@ -2176,5 +2176,18 @@
       "05-lista.jpg",
       "06-final.jpg"
     ]
+  },
+  "o-contrato-avisa-antes": {
+    "slug": "o-contrato-avisa-antes",
+    "titulo": "O contrato avisa antes",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-chat.jpg",
+      "03-lista.jpg",
+      "04-chat.jpg",
+      "05-destaque.jpg",
+      "06-final.jpg"
+    ]
   }
 }
