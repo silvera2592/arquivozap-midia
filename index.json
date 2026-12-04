@@ -2189,5 +2189,15 @@
       "05-destaque.jpg",
       "06-final.jpg"
     ]
+  },
+  "o-contrato-avisa-antes-stories": {
+    "slug": "o-contrato-avisa-antes-stories",
+    "titulo": "O contrato avisa antes — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-lista.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
