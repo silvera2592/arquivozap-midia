@@ -2163,5 +2163,18 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "check-4b-on-your-licence": {
+    "slug": "check-4b-on-your-licence",
+    "titulo": "Check 4b on your licence",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-destaque.jpg",
+      "04-passos.jpg",
+      "05-lista.jpg",
+      "06-final.jpg"
+    ]
   }
 }
