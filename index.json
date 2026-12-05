@@ -2212,5 +2212,15 @@
       "05-destaque.jpg",
       "06-final.jpg"
     ]
+  },
+  "bateu-na-estrada-cade-a-apolice-stories": {
+    "slug": "bateu-na-estrada-cade-a-apolice-stories",
+    "titulo": "Bateu na estrada? Cadê a apólice? — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
