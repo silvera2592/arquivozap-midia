@@ -2199,5 +2199,18 @@
       "02-lista.jpg",
       "03-texto.jpg"
     ]
+  },
+  "bateu-na-estrada-cade-a-apolice": {
+    "slug": "bateu-na-estrada-cade-a-apolice",
+    "titulo": "Bateu na estrada? Cadê a apólice?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-chat.jpg",
+      "03-passos.jpg",
+      "04-lista.jpg",
+      "05-destaque.jpg",
+      "06-final.jpg"
+    ]
   }
 }
