@@ -2222,5 +2222,19 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "duas-siglas-novas-chegam-na-nota": {
+    "slug": "duas-siglas-novas-chegam-na-nota",
+    "titulo": "Duas siglas novas chegam na nota",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-lista.jpg",
+      "03-passos.jpg",
+      "04-destaque.jpg",
+      "05-lista.jpg",
+      "06-texto.jpg",
+      "07-final.jpg"
+    ]
   }
 }
