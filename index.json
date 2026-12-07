@@ -2251,5 +2251,15 @@
       "07-destaque.jpg",
       "08-final.jpg"
     ]
+  },
+  "ficou-pequeno-a-loja-pode-negar-stories": {
+    "slug": "ficou-pequeno-a-loja-pode-negar-stories",
+    "titulo": "Ficou pequeno? A loja pode negar — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
