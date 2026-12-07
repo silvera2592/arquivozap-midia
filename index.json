@@ -2236,5 +2236,20 @@
       "06-texto.jpg",
       "07-final.jpg"
     ]
+  },
+  "ficou-pequeno-a-loja-pode-negar": {
+    "slug": "ficou-pequeno-a-loja-pode-negar",
+    "titulo": "Ficou pequeno? A loja pode negar",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-lista.jpg",
+      "04-passos.jpg",
+      "05-destaque.jpg",
+      "06-lista.jpg",
+      "07-destaque.jpg",
+      "08-final.jpg"
+    ]
   }
 }
