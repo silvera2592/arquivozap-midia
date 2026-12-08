@@ -2296,5 +2296,15 @@
       "05-texto.jpg",
       "06-final.jpg"
     ]
+  },
+  "chegou-o-carne-sao-12-datas-stories": {
+    "slug": "chegou-o-carne-sao-12-datas-stories",
+    "titulo": "Chegou o carnê? São 12 datas — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
