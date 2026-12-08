@@ -2261,5 +2261,13 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "parei-de-entrar-no-site-da-prefeitura": {
+    "slug": "parei-de-entrar-no-site-da-prefeitura",
+    "titulo": "parei de entrar no site da prefeitura",
+    "formato": "vertical",
+    "arquivos": [
+      "01-reels.mp4"
+    ]
   }
 }
