@@ -2283,5 +2283,18 @@
       "06-passos.jpg",
       "07-final.jpg"
     ]
+  },
+  "chegou-o-carne-sao-12-datas": {
+    "slug": "chegou-o-carne-sao-12-datas",
+    "titulo": "Chegou o carnê? São 12 datas",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-chat.jpg",
+      "03-lista.jpg",
+      "04-destaque.jpg",
+      "05-texto.jpg",
+      "06-final.jpg"
+    ]
   }
 }
