@@ -2269,5 +2269,19 @@
     "arquivos": [
       "01-reels.mp4"
     ]
+  },
+  "can-you-prove-the-miles": {
+    "slug": "can-you-prove-the-miles",
+    "titulo": "Can you prove the miles?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-lista.jpg",
+      "04-destaque.jpg",
+      "05-lista.jpg",
+      "06-passos.jpg",
+      "07-final.jpg"
+    ]
   }
 }
