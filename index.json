@@ -2320,5 +2320,13 @@
       "06-destaque.jpg",
       "07-final.jpg"
     ]
+  },
+  "pai-aposentado-olhe-a-digital": {
+    "slug": "pai-aposentado-olhe-a-digital",
+    "titulo": "Pai aposentado? Olhe a digital",
+    "formato": "vertical",
+    "arquivos": [
+      "01-reels.mp4"
+    ]
   }
 }
