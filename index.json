@@ -2306,5 +2306,19 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "pedreiro-vai-ter-que-emitir-nota": {
+    "slug": "pedreiro-vai-ter-que-emitir-nota",
+    "titulo": "Pedreiro vai ter que emitir nota?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-lista.jpg",
+      "04-texto.jpg",
+      "05-lista.jpg",
+      "06-destaque.jpg",
+      "07-final.jpg"
+    ]
   }
 }
