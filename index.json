@@ -2343,5 +2343,15 @@
       "07-lista.jpg",
       "08-final.jpg"
     ]
+  },
+  "seu-pai-faleceu-peca-a-pensao-ja-stories": {
+    "slug": "seu-pai-faleceu-peca-a-pensao-ja-stories",
+    "titulo": "Seu pai faleceu? Peça a pensão já — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
