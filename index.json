@@ -2328,5 +2328,20 @@
     "arquivos": [
       "01-reels.mp4"
     ]
+  },
+  "seu-pai-faleceu-peca-a-pensao-ja": {
+    "slug": "seu-pai-faleceu-peca-a-pensao-ja",
+    "titulo": "Seu pai faleceu? Peça a pensão já",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-chat.jpg",
+      "03-destaque.jpg",
+      "04-destaque.jpg",
+      "05-passos.jpg",
+      "06-lista.jpg",
+      "07-lista.jpg",
+      "08-final.jpg"
+    ]
   }
 }
