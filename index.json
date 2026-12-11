@@ -2353,5 +2353,18 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "cliente-novo-manda-a-foto": {
+    "slug": "cliente-novo-manda-a-foto",
+    "titulo": "Cliente novo? Manda a foto",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-chat.jpg",
+      "03-passos.jpg",
+      "04-lista.jpg",
+      "05-destaque.jpg",
+      "06-final.jpg"
+    ]
   }
 }
