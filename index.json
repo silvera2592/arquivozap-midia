@@ -2366,5 +2366,19 @@
       "05-destaque.jpg",
       "06-final.jpg"
     ]
+  },
+  "cade-a-receita-do-remedio-do-pai": {
+    "slug": "cade-a-receita-do-remedio-do-pai",
+    "titulo": "Cadê a receita do remédio do pai?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-chat.jpg",
+      "03-passos.jpg",
+      "04-notificacao.jpg",
+      "05-lista.jpg",
+      "06-destaque.jpg",
+      "07-final.jpg"
+    ]
   }
 }
