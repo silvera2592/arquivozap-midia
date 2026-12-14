@@ -2419,5 +2419,15 @@
       "07-lista.jpg",
       "08-final.jpg"
     ]
+  },
+  "vendeu-o-carro-a-multa-pode-ser-sua-stories": {
+    "slug": "vendeu-o-carro-a-multa-pode-ser-sua-stories",
+    "titulo": "Vendeu o carro? A multa pode ser sua — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
