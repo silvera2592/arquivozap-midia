@@ -2404,5 +2404,20 @@
       "06-passos.jpg",
       "07-final.jpg"
     ]
+  },
+  "vendeu-o-carro-a-multa-pode-ser-sua": {
+    "slug": "vendeu-o-carro-a-multa-pode-ser-sua",
+    "titulo": "Vendeu o carro? A multa pode ser sua",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-chat.jpg",
+      "03-passos.jpg",
+      "04-passos.jpg",
+      "05-destaque.jpg",
+      "06-destaque.jpg",
+      "07-lista.jpg",
+      "08-final.jpg"
+    ]
   }
 }
