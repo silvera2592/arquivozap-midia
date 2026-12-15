@@ -2464,5 +2464,15 @@
       "05-destaque.jpg",
       "06-final.jpg"
     ]
+  },
+  "antes-dos-presentes-quanto-sobra-stories": {
+    "slug": "antes-dos-presentes-quanto-sobra-stories",
+    "titulo": "Antes dos presentes, quanto sobra? — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
