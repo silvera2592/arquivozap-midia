@@ -2451,5 +2451,18 @@
       "06-passos.jpg",
       "07-final.jpg"
     ]
+  },
+  "antes-dos-presentes-quanto-sobra": {
+    "slug": "antes-dos-presentes-quanto-sobra",
+    "titulo": "Antes dos presentes, quanto sobra?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-chat.jpg",
+      "03-chat.jpg",
+      "04-passos.jpg",
+      "05-destaque.jpg",
+      "06-final.jpg"
+    ]
   }
 }
