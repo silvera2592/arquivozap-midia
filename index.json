@@ -2429,5 +2429,13 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "sem-a-nota-o-caminhao-nao-sai": {
+    "slug": "sem-a-nota-o-caminhao-nao-sai",
+    "titulo": "sem a nota o caminhão não sai",
+    "formato": "vertical",
+    "arquivos": [
+      "01-reels.mp4"
+    ]
   }
 }
