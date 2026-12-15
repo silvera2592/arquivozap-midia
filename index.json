@@ -2437,5 +2437,19 @@
     "arquivos": [
       "01-reels.mp4"
     ]
+  },
+  "it-counts-sales-not-profit": {
+    "slug": "it-counts-sales-not-profit",
+    "titulo": "It counts sales, not profit",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-lista.jpg",
+      "04-lista.jpg",
+      "05-destaque.jpg",
+      "06-passos.jpg",
+      "07-final.jpg"
+    ]
   }
 }
