@@ -2488,5 +2488,13 @@
       "06-lista.jpg",
       "07-final.jpg"
     ]
+  },
+  "dia-20-e-domingo-o-13-vence-sexta": {
+    "slug": "dia-20-e-domingo-o-13-vence-sexta",
+    "titulo": "Dia 20 é domingo. O 13º vence sexta",
+    "formato": "vertical",
+    "arquivos": [
+      "01-reels.mp4"
+    ]
   }
 }
