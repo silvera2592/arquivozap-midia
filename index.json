@@ -2511,5 +2511,15 @@
       "07-lista.jpg",
       "08-final.jpg"
     ]
+  },
+  "vai-doar-no-natal-pode-voltar-no-ir-stories": {
+    "slug": "vai-doar-no-natal-pode-voltar-no-ir-stories",
+    "titulo": "Vai doar no Natal? Pode voltar no IR — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
