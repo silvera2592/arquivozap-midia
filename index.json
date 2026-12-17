@@ -2496,5 +2496,20 @@
     "arquivos": [
       "01-reels.mp4"
     ]
+  },
+  "vai-doar-no-natal-pode-voltar-no-ir": {
+    "slug": "vai-doar-no-natal-pode-voltar-no-ir",
+    "titulo": "Vai doar no Natal? Pode voltar no IR",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-lista.jpg",
+      "04-passos.jpg",
+      "05-destaque.jpg",
+      "06-lista.jpg",
+      "07-lista.jpg",
+      "08-final.jpg"
+    ]
   }
 }
