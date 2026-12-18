@@ -2521,5 +2521,18 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "quanto-ja-foi-com-a-mae": {
+    "slug": "quanto-ja-foi-com-a-mae",
+    "titulo": "Quanto já foi com a mãe?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-chat.jpg",
+      "03-passos.jpg",
+      "04-destaque.jpg",
+      "05-lista.jpg",
+      "06-final.jpg"
+    ]
   }
 }
