@@ -2534,5 +2534,15 @@
       "05-lista.jpg",
       "06-final.jpg"
     ]
+  },
+  "quanto-ja-foi-com-a-mae-stories": {
+    "slug": "quanto-ja-foi-com-a-mae-stories",
+    "titulo": "Quanto já foi com a mãe? — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
