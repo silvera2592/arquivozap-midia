@@ -2544,5 +2544,19 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "o-que-vence-ate-voce-voltar": {
+    "slug": "o-que-vence-ate-voce-voltar",
+    "titulo": "O que vence até você voltar?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-passos.jpg",
+      "03-notificacao.jpg",
+      "04-chat.jpg",
+      "05-lista.jpg",
+      "06-destaque.jpg",
+      "07-final.jpg"
+    ]
   }
 }
