@@ -2568,5 +2568,19 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "ainda-tem-talao-na-gaveta": {
+    "slug": "ainda-tem-talao-na-gaveta",
+    "titulo": "Ainda tem talão na gaveta?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-texto.jpg",
+      "03-lista.jpg",
+      "04-destaque.jpg",
+      "05-passos.jpg",
+      "06-passos.jpg",
+      "07-final.jpg"
+    ]
   }
 }
