@@ -2582,5 +2582,20 @@
       "06-passos.jpg",
       "07-final.jpg"
     ]
+  },
+  "seu-tempo-fecha-antes-de-2027": {
+    "slug": "seu-tempo-fecha-antes-de-2027",
+    "titulo": "Seu tempo fecha antes de 2027?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-passos.jpg",
+      "03-destaque.jpg",
+      "04-destaque.jpg",
+      "05-passos.jpg",
+      "06-lista.jpg",
+      "07-destaque.jpg",
+      "08-final.jpg"
+    ]
   }
 }
