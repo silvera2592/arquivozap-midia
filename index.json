@@ -2607,5 +2607,13 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "a-nota-fiscal-em-4-epocas": {
+    "slug": "a-nota-fiscal-em-4-epocas",
+    "titulo": "A nota fiscal em 4 épocas",
+    "formato": "vertical",
+    "arquivos": [
+      "01-reels.mp4"
+    ]
   }
 }
