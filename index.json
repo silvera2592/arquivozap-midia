@@ -2615,5 +2615,19 @@
     "arquivos": [
       "01-reels.mp4"
     ]
+  },
+  "old-job-wheres-the-pension": {
+    "slug": "old-job-wheres-the-pension",
+    "titulo": "Where's the pension from your old job?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-destaque.jpg",
+      "04-passos.jpg",
+      "05-passos.jpg",
+      "06-destaque.jpg",
+      "07-final.jpg"
+    ]
   }
 }
