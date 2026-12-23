@@ -2666,5 +2666,13 @@
       "06-lista.jpg",
       "07-final.jpg"
     ]
+  },
+  "vai-revezar-o-volante": {
+    "slug": "vai-revezar-o-volante",
+    "titulo": "Vai revezar o volante?",
+    "formato": "vertical",
+    "arquivos": [
+      "01-reels.mp4"
+    ]
   }
 }
