@@ -2682,5 +2682,13 @@
     "arquivos": [
       "01-data.jpg"
     ]
+  },
+  "feliz-natal-notas": {
+    "slug": "feliz-natal-notas",
+    "titulo": "Feliz Natal",
+    "formato": "retrato",
+    "arquivos": [
+      "01-data.jpg"
+    ]
   }
 }
