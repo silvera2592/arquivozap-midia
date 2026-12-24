@@ -2674,5 +2674,13 @@
     "arquivos": [
       "01-reels.mp4"
     ]
+  },
+  "feliz-natal": {
+    "slug": "feliz-natal",
+    "titulo": "Feliz Natal",
+    "formato": "retrato",
+    "arquivos": [
+      "01-data.jpg"
+    ]
   }
 }
