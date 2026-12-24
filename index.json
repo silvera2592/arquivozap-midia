@@ -2690,5 +2690,19 @@
     "arquivos": [
       "01-data.jpg"
     ]
+  },
+  "tem-empregada-janeiro-tem-2-prazos": {
+    "slug": "tem-empregada-janeiro-tem-2-prazos",
+    "titulo": "Tem empregada? Janeiro tem 2 prazos",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-lista.jpg",
+      "04-passos.jpg",
+      "05-passos.jpg",
+      "06-destaque.jpg",
+      "07-final.jpg"
+    ]
   }
 }
