@@ -2704,5 +2704,15 @@
       "06-destaque.jpg",
       "07-final.jpg"
     ]
+  },
+  "tem-empregada-janeiro-tem-2-prazos-stories": {
+    "slug": "tem-empregada-janeiro-tem-2-prazos-stories",
+    "titulo": "Tem empregada? Janeiro tem 2 prazos — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
