@@ -2728,5 +2728,18 @@
       "06-destaque.jpg",
       "07-final.jpg"
     ]
+  },
+  "quanto-pode-gastar-em-janeiro": {
+    "slug": "quanto-pode-gastar-em-janeiro",
+    "titulo": "Quanto pode gastar em janeiro?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-passos.jpg",
+      "03-chat.jpg",
+      "04-destaque.jpg",
+      "05-lista.jpg",
+      "06-final.jpg"
+    ]
   }
 }
