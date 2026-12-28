@@ -2775,5 +2775,19 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "o-site-da-prefeitura-travou-sua-nota": {
+    "slug": "o-site-da-prefeitura-travou-sua-nota",
+    "titulo": "A prefeitura travou sua nota?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-passos.jpg",
+      "03-passos.jpg",
+      "04-destaque.jpg",
+      "05-passos.jpg",
+      "06-passos.jpg",
+      "07-final.jpg"
+    ]
   }
 }
