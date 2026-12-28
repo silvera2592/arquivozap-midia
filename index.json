@@ -2789,5 +2789,19 @@
       "06-passos.jpg",
       "07-final.jpg"
     ]
+  },
+  "e-mei-a-nota-muda-em-janeiro": {
+    "slug": "e-mei-a-nota-muda-em-janeiro",
+    "titulo": "É MEI? A nota muda em janeiro",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-passos.jpg",
+      "04-passos.jpg",
+      "05-destaque.jpg",
+      "06-destaque.jpg",
+      "07-final.jpg"
+    ]
   }
 }
