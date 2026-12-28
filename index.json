@@ -2803,5 +2803,15 @@
       "06-destaque.jpg",
       "07-final.jpg"
     ]
+  },
+  "e-mei-a-nota-muda-em-janeiro-stories": {
+    "slug": "e-mei-a-nota-muda-em-janeiro-stories",
+    "titulo": "É MEI? A nota muda em janeiro — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
