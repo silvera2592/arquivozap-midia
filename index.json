@@ -2841,5 +2841,15 @@
       "05-texto.jpg",
       "06-final.jpg"
     ]
+  },
+  "tudo-sem-pasta-uma-frase-arruma-stories": {
+    "slug": "tudo-sem-pasta-uma-frase-arruma-stories",
+    "titulo": "Tudo sem pasta? Uma frase arruma — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
