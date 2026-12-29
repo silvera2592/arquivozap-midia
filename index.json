@@ -2813,5 +2813,20 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "tax-bill-3000-why-pay-4500": {
+    "slug": "tax-bill-3000-why-pay-4500",
+    "titulo": "Tax bill £3,000. Why pay £4,500?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-passos.jpg",
+      "04-destaque.jpg",
+      "05-passos.jpg",
+      "06-passos.jpg",
+      "07-destaque.jpg",
+      "08-final.jpg"
+    ]
   }
 }
