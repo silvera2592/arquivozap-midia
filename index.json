@@ -2828,5 +2828,18 @@
       "07-destaque.jpg",
       "08-final.jpg"
     ]
+  },
+  "tudo-sem-pasta-uma-frase-arruma": {
+    "slug": "tudo-sem-pasta-uma-frase-arruma",
+    "titulo": "Tudo sem pasta? Uma frase arruma",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-chat.jpg",
+      "03-passos.jpg",
+      "04-destaque.jpg",
+      "05-texto.jpg",
+      "06-final.jpg"
+    ]
   }
 }
