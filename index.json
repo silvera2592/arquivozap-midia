@@ -2865,5 +2865,13 @@
       "06-lista.jpg",
       "07-final.jpg"
     ]
+  },
+  "sem-celular-quem-bloqueia-o-seu": {
+    "slug": "sem-celular-quem-bloqueia-o-seu",
+    "titulo": "Sem celular, quem bloqueia o seu?",
+    "formato": "vertical",
+    "arquivos": [
+      "01-reels.mp4"
+    ]
   }
 }
