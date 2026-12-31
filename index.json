@@ -2873,5 +2873,19 @@
     "arquivos": [
       "01-reels.mp4"
     ]
+  },
+  "perdeu-o-mei-da-para-voltar": {
+    "slug": "perdeu-o-mei-da-para-voltar",
+    "titulo": "Perdeu o MEI? Dá para voltar",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-passos.jpg",
+      "04-passos.jpg",
+      "05-destaque.jpg",
+      "06-lista.jpg",
+      "07-final.jpg"
+    ]
   }
 }
