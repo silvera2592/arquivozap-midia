@@ -2897,5 +2897,13 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "feliz-ano-novo": {
+    "slug": "feliz-ano-novo",
+    "titulo": "Feliz 2027",
+    "formato": "retrato",
+    "arquivos": [
+      "01-data.jpg"
+    ]
   }
 }
