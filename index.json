@@ -2913,5 +2913,19 @@
     "arquivos": [
       "01-data.jpg"
     ]
+  },
+  "married-and-one-of-you-earns-less": {
+    "slug": "married-and-one-of-you-earns-less",
+    "titulo": "Married, and one of you earns less?",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-lista.jpg",
+      "04-lista.jpg",
+      "05-passos.jpg",
+      "06-lista.jpg",
+      "07-final.jpg"
+    ]
   }
 }
