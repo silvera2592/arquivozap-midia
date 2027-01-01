@@ -2940,5 +2940,15 @@
       "05-lista.jpg",
       "06-final.jpg"
     ]
+  },
+  "anotou-o-gasto-segue-o-recibo-stories": {
+    "slug": "anotou-o-gasto-segue-o-recibo-stories",
+    "titulo": "Anotou o gasto? Segue o recibo — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
