@@ -2905,5 +2905,13 @@
     "arquivos": [
       "01-data.jpg"
     ]
+  },
+  "feliz-ano-novo-notas": {
+    "slug": "feliz-ano-novo-notas",
+    "titulo": "Feliz 2027",
+    "formato": "retrato",
+    "arquivos": [
+      "01-data.jpg"
+    ]
   }
 }
