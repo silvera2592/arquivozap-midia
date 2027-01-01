@@ -2927,5 +2927,18 @@
       "06-lista.jpg",
       "07-final.jpg"
     ]
+  },
+  "anotou-o-gasto-segue-o-recibo": {
+    "slug": "anotou-o-gasto-segue-o-recibo",
+    "titulo": "Anotou o gasto? Segue o recibo",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-chat.jpg",
+      "03-passos.jpg",
+      "04-destaque.jpg",
+      "05-lista.jpg",
+      "06-final.jpg"
+    ]
   }
 }
