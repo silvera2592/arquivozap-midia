@@ -2950,5 +2950,18 @@
       "02-destaque.jpg",
       "03-texto.jpg"
     ]
+  },
+  "a-escola-pediu-a-vacina-dele": {
+    "slug": "a-escola-pediu-a-vacina-dele",
+    "titulo": "A escola pediu a vacina dele",
+    "formato": "retrato",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-chat.jpg",
+      "03-passos.jpg",
+      "04-lista.jpg",
+      "05-destaque.jpg",
+      "06-final.jpg"
+    ]
   }
 }
