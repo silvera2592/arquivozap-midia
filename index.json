@@ -2963,5 +2963,15 @@
       "05-destaque.jpg",
       "06-final.jpg"
     ]
+  },
+  "a-escola-pediu-a-vacina-dele-stories": {
+    "slug": "a-escola-pediu-a-vacina-dele-stories",
+    "titulo": "A escola pediu a vacina dele — stories",
+    "formato": "vertical",
+    "arquivos": [
+      "01-capa.jpg",
+      "02-destaque.jpg",
+      "03-texto.jpg"
+    ]
   }
 }
